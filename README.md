@@ -126,21 +126,24 @@ El contenido del mensaje incluye:
 
 ## 📁 Estructura del Proyecto
 
-```
-/src
-  /controllers
-    contact.controller.js
-  /routes
-    contact.routes.js
-  /services
-    email.service.js
-  /middlewares
-    rateLimit.js
-  /utils
-    validate.js
-  app.js
-server.js
-```
+backend/
+│
+├── src/
+│   ├── controllers/
+│   │   └── contact.controller.js
+│   ├── routes/
+│   │   └── contact.routes.js
+│   ├── services/
+│   │   └── email.service.js
+│   ├── middlewares/
+│   │   └── rateLimit.js
+│   ├── utils/
+│   │   └── validate.js
+│   └── app.js
+│
+├── server.js
+├── .env
+├── package.json
 
 ---
 
